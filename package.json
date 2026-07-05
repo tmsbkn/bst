@@ -1,0 +1,29 @@
+{
+  "name": "bst",
+  "version": "1.0.0",
+  "description": "Binary Search Tree demonstration",
+  "keywords": [
+    "cs"
+  ],
+  "homepage": "https://github.com/tmsbkn/bst#readme",
+  "bugs": {
+    "url": "https://github.com/tmsbkn/bst/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tmsbkn/bst.git"
+  },
+  "license": "MIT",
+  "author": "tmsbkn",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@eslint/markdown": "^8.0.3",
+    "eslint": "^10.6.0",
+    "globals": "^17.7.0"
+  }
+}
