@@ -1,7 +1,7 @@
 export default class Node {
-  constructor(data, leftChild = null, rightChild = null) {
+  constructor(data, left = null, right = null) {
     this.data = data;
-    this.leftChild = leftChild;
-    this.rightChild = rightChild;
+    this.left = left;
+    this.right = right;
   }
 }
